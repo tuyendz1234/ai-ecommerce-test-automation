@@ -1,0 +1,378 @@
+[
+  {
+    "timestamp": "2026-11-26T17:23:01.232820",
+    "scenario_id": "TC_CHECKOUT_01",
+    "output_file": "test_ai_checkout.py",
+    "source": "gemini-3.8-flash",
+    "generation_time_sec": 132.59,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-11-26T17:23:01.876283",
+    "scenario_id": "TC_CHECKOUT_01",
+    "output_file": "test_ai_checkout.py",
+    "source": "gemini-3.5-flash-lite",
+    "generation_time_sec": 8.54,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-11-26T17:23:12.256057",
+    "scenario_id": "TC_INVENTORY_01",
+    "output_file": "test_ai_inventory.py",
+    "source": "gemini-3.5-flash-lite",
+    "generation_time_sec": 10.37,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-11-26T17:23:17.061598",
+    "scenario_id": "TC_INVENTORY_01",
+    "output_file": "test_ai_inventory.py",
+    "source": "gemini-3.8-flash",
+    "generation_time_sec": 15.82,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-11-26T17:24:26.744566",
+    "scenario_id": "TC_CHECKOUT_01",
+    "output_file": "test_ai_checkout.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-11-26T17:24:26.745950",
+    "scenario_id": "TC_INVENTORY_01",
+    "output_file": "test_ai_inventory.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-11-26T18:02:14.303796",
+    "scenario_id": "TC_CHECKOUT_01",
+    "output_file": "test_ai_checkout.py",
+    "source": "gemini-3.5-flash-lite",
+    "generation_time_sec": 17.97,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-11-26T18:09:35.033608",
+    "scenario_id": "TC_CHECKOUT_01",
+    "output_file": "test_ai_checkout.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-11-26T18:09:53.021851",
+    "scenario_id": "TC_INVENTORY_01",
+    "output_file": "test_ai_inventory.py",
+    "source": "gemini-3.5-flash-lite",
+    "generation_time_sec": 17.97,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-11-26T18:10:26.769304",
+    "scenario_id": "TC_LOGIN_NEG_01",
+    "output_file": "test_ai_login_negative.py",
+    "source": "gemini-3.5-flash-lite",
+    "generation_time_sec": 33.71,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-11-26T18:11:57.838293",
+    "scenario_id": "TC_INVENTORY_ADV_01",
+    "output_file": "test_ai_inventory_advanced.py",
+    "source": "gemini-3.5-flash-lite",
+    "generation_time_sec": 90.99,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-11-26T18:12:08.949007",
+    "scenario_id": "TC_CHECKOUT_ADV_01",
+    "output_file": "test_ai_checkout_advanced.py",
+    "source": "gemini-3.5-flash-lite",
+    "generation_time_sec": 11.07,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-11-26T18:12:17.192483",
+    "scenario_id": "TC_SESSION_01",
+    "output_file": "test_ai_session.py",
+    "source": "gemini-3.5-flash-lite",
+    "generation_time_sec": 8.2,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-11-26T18:33:27.526107",
+    "scenario_id": "TC_CHECKOUT_01",
+    "output_file": "test_ai_checkout.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-11-26T18:33:27.538455",
+    "scenario_id": "TC_INVENTORY_01",
+    "output_file": "test_ai_inventory.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-11-26T18:33:27.547434",
+    "scenario_id": "TC_LOGIN_NEG_01",
+    "output_file": "test_ai_login_negative.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-11-26T18:33:27.559542",
+    "scenario_id": "TC_INVENTORY_ADV_01",
+    "output_file": "test_ai_inventory_advanced.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-11-26T18:33:27.570443",
+    "scenario_id": "TC_CHECKOUT_ADV_01",
+    "output_file": "test_ai_checkout_advanced.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-11-26T18:33:27.584459",
+    "scenario_id": "TC_SESSION_01",
+    "output_file": "test_ai_session.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-11-27T18:48:31",
+    "scenario_id": "TC_CHECKOUT_01",
+    "output_file": "test_ai_checkout.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-11-27T18:48:31",
+    "scenario_id": "TC_INVENTORY_01",
+    "output_file": "test_ai_inventory.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-11-27T18:48:31",
+    "scenario_id": "TC_LOGIN_NEG_01",
+    "output_file": "test_ai_login_negative.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-11-27T18:48:31",
+    "scenario_id": "TC_INVENTORY_ADV_01",
+    "output_file": "test_ai_inventory_advanced.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-11-27T18:48:31",
+    "scenario_id": "TC_CHECKOUT_ADV_01",
+    "output_file": "test_ai_checkout_advanced.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-11-27T18:48:31",
+    "scenario_id": "TC_SESSION_01",
+    "output_file": "test_ai_session.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-11-27T18:50:25",
+    "scenario_id": "TC_AE_SEARCH_01",
+    "output_file": "test_ai_automation_exercise.py",
+    "source": "gemini-3.5-flash-lite",
+    "generation_time_sec": 113.95,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-12-06T05:48:16",
+    "scenario_id": "TC_CHECKOUT_01",
+    "output_file": "test_ai_checkout.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-12-06T05:48:16",
+    "scenario_id": "TC_INVENTORY_01",
+    "output_file": "test_ai_inventory.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-12-06T05:48:16",
+    "scenario_id": "TC_LOGIN_NEG_01",
+    "output_file": "test_ai_login_negative.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-12-06T05:48:16",
+    "scenario_id": "TC_INVENTORY_ADV_01",
+    "output_file": "test_ai_inventory_advanced.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-12-06T05:48:16",
+    "scenario_id": "TC_CHECKOUT_ADV_01",
+    "output_file": "test_ai_checkout_advanced.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-12-06T05:48:16",
+    "scenario_id": "TC_SESSION_01",
+    "output_file": "test_ai_session.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-12-06T05:48:16",
+    "scenario_id": "TC_AE_SEARCH_01",
+    "output_file": "test_ai_automation_exercise.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-12-06T05:58:24",
+    "scenario_id": "TC_CHECKOUT_01",
+    "output_file": "test_ai_checkout.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-12-06T05:58:24",
+    "scenario_id": "TC_INVENTORY_01",
+    "output_file": "test_ai_inventory.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-12-06T05:58:24",
+    "scenario_id": "TC_LOGIN_NEG_01",
+    "output_file": "test_ai_login_negative.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-12-06T05:58:24",
+    "scenario_id": "TC_INVENTORY_ADV_01",
+    "output_file": "test_ai_inventory_advanced.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-12-06T05:58:24",
+    "scenario_id": "TC_CHECKOUT_ADV_01",
+    "output_file": "test_ai_checkout_advanced.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-12-06T05:58:24",
+    "scenario_id": "TC_SESSION_01",
+    "output_file": "test_ai_session.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-12-06T05:59:11",
+    "scenario_id": "TC_AE_SEARCH_01",
+    "output_file": "test_ai_automation_exercise.py",
+    "source": "gemini-3.8-flash",
+    "generation_time_sec": 47.76,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-12-06T09:06:51",
+    "scenario_id": "TC_CHECKOUT_01",
+    "output_file": "test_ai_checkout.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-12-06T09:06:51",
+    "scenario_id": "TC_INVENTORY_01",
+    "output_file": "test_ai_inventory.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-12-06T09:06:51",
+    "scenario_id": "TC_LOGIN_NEG_01",
+    "output_file": "test_ai_login_negative.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-12-06T09:06:51",
+    "scenario_id": "TC_INVENTORY_ADV_01",
+    "output_file": "test_ai_inventory_advanced.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-12-06T09:06:51",
+    "scenario_id": "TC_CHECKOUT_ADV_01",
+    "output_file": "test_ai_checkout_advanced.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-12-06T09:06:51",
+    "scenario_id": "TC_SESSION_01",
+    "output_file": "test_ai_session.py",
+    "source": "cache",
+    "generation_time_sec": 0.0,
+    "ast_valid": true
+  },
+  {
+    "timestamp": "2026-12-06T09:07:37",
+    "scenario_id": "TC_AE_SEARCH_01",
+    "output_file": "test_ai_automation_exercise.py",
+    "source": "gemini-3.8-flash",
+    "generation_time_sec": 45.73,
+    "ast_valid": true
+  }
+]

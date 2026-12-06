@@ -1,0 +1,10 @@
+.env
+venv/
+__pycache__/
+*.pyc
+allure-results/
+allure-report/
+.pytest_cache/
+ai_module/.scenario_cache.json
+.clinerules
+.vscode/
